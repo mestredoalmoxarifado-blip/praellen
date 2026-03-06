@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ellen ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+  <h1>Uma pergunta antes de entrar...</h1>
+  <input type="password" id="senha" placeholder="Digite a senha">
+  <button onclick="entrar()">Entrar</button>
+</div>
+
+<div id="site" class="hidden">
+
+  <audio id="musica" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <section class="hero">
+    <h1>Ellen ❤️</h1>
+    <p>Esse site é só para te lembrar de uma coisa...</p>
+  </section>
+
+  <section class="pergunta">
+    <h2>Você me ama?</h2>
+    <div class="botoes">
+      <button id="sim" onclick="respostaSim()">SIM ❤️</button>
+      <button id="nao">não 😒</button>
+    </div>
+  </section>
+
+  <section id="resposta" class="hidden">
+    <h1>Eu também te amo! ❤️</h1>
+  </section>
+
+  <section class="fotos">
+    <p class="texto">Cada momento com você é especial.</p>
+    <div class="galeria">
+      <img src="img/foto1.jpg" class="fade">
+      <img src="img/foto2.jpg" class="fade">
+      <img src="img/foto3.jpg" class="fade">
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
